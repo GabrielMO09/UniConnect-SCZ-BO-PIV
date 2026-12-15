@@ -1,0 +1,8 @@
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.csproj.AssemblyReference.cache
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.AssemblyInfoInputs.cache
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.AssemblyInfo.cs
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.csproj.CoreCompileInputs.cache
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\INGENIERIA EN SISTEMAS\MATERIAS 7MO SEMESTRE\PROGRMACION IV\PROYECTO-UNICODE-SCZ\University-upds-api\obj\Debug\net10.0\University.Upds.Api.MvcApplicationPartsAssemblyInfo.cache

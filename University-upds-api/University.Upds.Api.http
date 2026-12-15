@@ -1,0 +1,6 @@
+@University.Upds.Api_HostAddress = http://localhost:5153
+
+GET {{University.Upds.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
